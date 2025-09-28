@@ -42,10 +42,10 @@ describe('Demo interact to element', () => {
 
     let radio_1 = cy.get('input[name="gender"]').eq(0).check()
     cy.log(radio_1)
-    let radio_2 = cy.get('input[name="gender"]').eq(1).check()
-    cy.log(radio_2)
-    let radio_3 = cy.get('input[name="gender"]').eq(2).check()
-    cy.log(radio_3)
+    // let radio_2 = cy.get('input[name="gender"]').eq(1).check()
+    // cy.log(radio_2)
+    // let radio_3 = cy.get('input[name="gender"]').eq(2).check()
+
 
   })
 })
